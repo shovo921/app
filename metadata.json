@@ -1,0 +1,5 @@
+{
+  "name": "Data Extraction Assistant",
+  "description": "Collects and filters application data from ndmscbd.org by ID range and subject.",
+  "requestFramePermissions": []
+}
